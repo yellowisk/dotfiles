@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Focus the installed Ligia web app (Brave PWA, ligia.web.app), or open it if it isn't running.
+# Bound to Ctrl+Super+Alt+L in ~/.config/hypr/hyprland.lua (lives in ~/dotfiles).
+set -euo pipefail
+APP=fmhoilhpcngmejocockhdkaalcfoojfc
+# Wayland app id is brave-<id>-Default; on X11 it would be crx_<id>. Match the id either way.
+addr=$(hyprctl clients -j | jq -r --arg a "$APP" 'first(.[] | select(.class | test($a))) | .address // empty')
+if [[ -n "$addr" ]]; then
+  hyprctl dispatch "hl.dsp.focus({ window = \"address:$addr\" })" >/dev/null
+else
+  setsid -f /opt/brave-bin/brave --profile-directory=Default --app-id="$APP" >/dev/null 2>&1
+fi

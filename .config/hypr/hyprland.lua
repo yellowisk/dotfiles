@@ -113,3 +113,9 @@ hl.config({
 		vrr = 1,
 	},
 })
+
+-- ==================
+-- LIGIA
+-- ==================
+-- Focus the Ligia web app, or open it (scripts/ligia-app).
+hl.bind("CTRL + SUPER + ALT + L", hl.dsp.exec_cmd(os.getenv("HOME") .. "/.config/hypr/scripts/ligia-app"))
