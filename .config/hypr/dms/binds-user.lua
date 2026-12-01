@@ -131,7 +131,7 @@ hl.bind(mod .. " + bracketright", hl.dsp.layout("preselect r"))
 
 -- === Sizing & Layout ===
 hl.bind(mod .. " + R", hl.dsp.layout("togglesplit"))
-hl.bind(mod .. " + CTRL + F", hl.dsp.exec_raw("resizeactive", "exact 100%"))
+hl.bind(mod .. " + CTRL + F", hl.dsp.window.fullscreen({ mode = "maximized" }))
 
 -- === Move/resize windows with mainMod + LMB/RMB and dragging ===
 hl.bind(mod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true, description = "Move window" })
@@ -141,10 +141,10 @@ hl.bind(mod .. " + code:20", hl.dsp.window.resize({ x = -100, y = 0, relative = 
 hl.bind(mod .. " + code:21", hl.dsp.window.resize({ x = 100, y = 0, relative = true }), { description = "Shrink window left" })
 
 -- === Manual Sizing ===
-hl.bind(mod .. " + minus", hl.dsp.exec_raw("resizeactive", "-10% 0"), { repeating = true })
-hl.bind(mod .. " + equal", hl.dsp.exec_raw("resizeactive", "10% 0"), { repeating = true })
-hl.bind(mod .. " + SHIFT + minus", hl.dsp.exec_raw("resizeactive", "0 -10%"), { repeating = true })
-hl.bind(mod .. " + SHIFT + equal", hl.dsp.exec_raw("resizeactive", "0 10%"), { repeating = true })
+hl.bind(mod .. " + minus", hl.dsp.window.resize({ x = -100, y = 0, relative = true }), { repeating = true })
+hl.bind(mod .. " + equal", hl.dsp.window.resize({ x = 100, y = 0, relative = true }), { repeating = true })
+hl.bind(mod .. " + SHIFT + minus", hl.dsp.window.resize({ x = 0, y = -100, relative = true }), { repeating = true })
+hl.bind(mod .. " + SHIFT + equal", hl.dsp.window.resize({ x = 0, y = 100, relative = true }), { repeating = true })
 
 -- === Screenshots ===
 hl.bind("Print", hl.dsp.exec_cmd("dms screenshot"))
