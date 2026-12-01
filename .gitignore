@@ -13,6 +13,13 @@
 # DMS config-migration backups (auto-generated, local only)
 .config/hypr/.dms-backups/
 
+# DMS runtime state — plugin clones are managed by `dms plugins`, the rest is regenerated
+.config/dms/plugins/
+.config/dms/.changelog-*
+.config/dms/.firstlaunch
+.config/dms/firefox.css
+.config/dms/zen.css
+
 # OS noise
 .DS_Store
 Thumbs.db

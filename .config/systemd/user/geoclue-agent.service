@@ -1,0 +1,11 @@
+[Unit]
+Description=GeoClue location agent (lets dms get location without GNOME/KDE)
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=/usr/lib/geoclue-2.0/demos/agent
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target

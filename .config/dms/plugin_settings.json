@@ -1,0 +1,37 @@
+{
+  "dankPomodoroTimer": {
+    "enabled": true
+  },
+  "dankLauncherKeys": {
+    "enabled": true
+  },
+  "dankBatteryAlerts": {
+    "enabled": true
+  },
+  "calculator": {
+    "enabled": true,
+    "trigger": "="
+  },
+  "screenRecorder": {
+    "enabled": true,
+    "captureSource": "screen"
+  },
+  "emojiLauncher": {
+    "enabled": true
+  },
+  "imageConverter": {
+    "enabled": true
+  },
+  "gitmojiLauncher": {
+    "enabled": true
+  },
+  "dankKDEConnect": {
+    "enabled": true
+  },
+  "displaySettings": {
+    "enabled": true
+  },
+  "ligiaFocus": {
+    "enabled": true
+  }
+}
